@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1a"/>
+      <stop offset="0.55" stop-color="#0b1530"/>
+      <stop offset="1" stop-color="#1b0f2e"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="996" height="296" rx="22" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2"/>
+  <g opacity="0.16" stroke="#22d3ee">
+    <path d="M0 250 H1000 M0 270 H1000 M80 0 V300 M920 0 V300"/>
+  </g>
+  <circle cx="42" cy="38" r="8" fill="#ef4444"/>
+  <circle cx="70" cy="38" r="8" fill="#facc15"/>
+  <circle cx="98" cy="38" r="8" fill="#22c55e"/>
+  <text x="130" y="45" font-family="monospace" font-size="17" fill="#94a3b8">neo@github: ~/perfil</text>
+  <text x="500" y="118" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="58" font-weight="bold" fill="url(#name)">Neo Páez Hernández</text>
+  <text x="500" y="162" text-anchor="middle" font-family="monospace" font-size="27" fill="#a7f3d0">&gt; Future Software Developer</text>
+  <rect x="796" y="140" width="14" height="27" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Verdana, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">
+    <rect x="205" y="198" width="180" height="42" rx="21" fill="#083344" stroke="#22d3ee" stroke-width="2"/>
+    <text x="295" y="226" fill="#a5f3fc">🎓 DAM</text>
+    <rect x="405" y="198" width="210" height="42" rx="21" fill="#3b0a24" stroke="#ec4899" stroke-width="2"/>
+    <text x="510" y="226" fill="#fbcfe8">🏫 Colegio Literator</text>
+    <rect x="635" y="198" width="170" height="42" rx="21" fill="#052e16" stroke="#22c55e" stroke-width="2"/>
+    <text x="720" y="226" fill="#bbf7d0">📍 Aranjuez</text>
+  </g>
+  <text x="500" y="275" text-anchor="middle" font-family="monospace" font-size="16" fill="#64748b">Java · MySQL · aplicaciones móviles · backend · bases de datos</text>
+</svg>
