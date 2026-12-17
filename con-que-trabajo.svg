@@ -1,32 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
-  <defs>
-    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111f"/>
-      <stop offset="1" stop-color="#160b2b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344">
+<defs>
+    <linearGradient id="tra-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b18"/><stop offset="0.55" stop-color="#071426"/><stop offset="1" stop-color="#0a1e33"/>
     </linearGradient>
+    <linearGradient id="tra-acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f7bff"/><stop offset="0.55" stop-color="#38bdf8"/><stop offset="1" stop-color="#2ee6b8"/>
+    </linearGradient>
+    <radialGradient id="tra-glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2f7bff" stop-opacity="0.35"/><stop offset="1" stop-color="#2f7bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tra-glowM" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ee6b8" stop-opacity="0.28"/><stop offset="1" stop-color="#2ee6b8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tra-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#38bdf8" opacity="0.16"/>
+    </pattern>
+    <clipPath id="tra-clip"><rect width="1000" height="344" rx="24"/></clipPath>
   </defs>
-  <rect width="1000" height="320" rx="22" fill="url(#bg3)"/>
-  <rect width="1000" height="52" rx="22" fill="#0f172a"/>
-  <rect y="30" width="1000" height="22" fill="#0f172a"/>
-  <circle cx="36" cy="26" r="8" fill="#ef4444"/>
-  <circle cx="64" cy="26" r="8" fill="#facc15"/>
-  <circle cx="92" cy="26" r="8" fill="#22c55e"/>
-  <text x="122" y="34" font-family="monospace" font-size="18" fill="#94a3b8">neo@github: ~/con-que-trabajo</text>
-  <text x="958" y="34" text-anchor="end" font-family="monospace" font-size="18" font-weight="bold" fill="#22d3ee">🛠️ CON QUÉ TRABAJO</text>
-  <text x="48" y="98" font-family="monospace" font-size="22"><tspan fill="#22c55e">$</tspan><tspan fill="#e2e8f0"> ls ./stack</tspan></text>
-  <!-- tarjeta Java -->
-  <rect x="48" y="122" width="432" height="150" rx="16" fill="#1c0a1e" stroke="#ec4899" stroke-width="2"/>
-  <text x="80" y="172" font-family="Verdana, Arial, sans-serif" font-size="38" font-weight="bold" fill="#f9a8d4">☕ Java</text>
-  <g font-family="monospace" font-size="19" fill="#fbcfe8">
-    <text x="80" y="210">▸ Programación orientada a objetos</text>
-    <text x="80" y="242">▸ Ejercicios y proyectos de clase</text>
-  </g>
-  <!-- tarjeta MySQL -->
-  <rect x="520" y="122" width="432" height="150" rx="16" fill="#06202e" stroke="#22d3ee" stroke-width="2"/>
-  <text x="552" y="172" font-family="Verdana, Arial, sans-serif" font-size="38" font-weight="bold" fill="#67e8f9">🐬 MySQL</text>
-  <g font-family="monospace" font-size="19" fill="#a5f3fc">
-    <text x="552" y="210">▸ Diseño de bases de datos</text>
-    <text x="552" y="242">▸ Consultas SQL</text>
-  </g>
-  <rect x="2" y="2" width="996" height="316" rx="20" fill="none" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="2"/>
+<linearGradient id="acc-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#2ee6b8"/></linearGradient>
+<rect width="1000" height="344" rx="24" fill="url(#tra-bg)"/><rect width="1000" height="344" rx="24" fill="url(#tra-dots)"/>
+<g clip-path="url(#tra-clip)">
+<ellipse cx="200" cy="20" rx="360" ry="170" fill="url(#tra-glowB)"/>
+<ellipse cx="850" cy="330" rx="360" ry="180" fill="url(#tra-glowM)"/>
+<circle cx="703" cy="77" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="590" cy="103" r="2.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.3s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="232" cy="159" r="3" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.0s" begin="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="118" cy="240" r="2.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="1.8s" begin="2.3s" repeatCount="indefinite"/></circle>
+<circle cx="676" cy="158" r="1.8" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.9s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="598" cy="28" r="1.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.1s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="176" cy="303" r="1.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle cx="154" cy="45" r="2.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.0s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="905" cy="44" r="2.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.4s" begin="2.0s" repeatCount="indefinite"/></circle>
+<circle cx="386" cy="310" r="3" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.6s" begin="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="266" cy="107" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="1.9s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="364" cy="234" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="415" cy="43" r="3" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.3s" begin="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="382" cy="180" r="1.8" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="1.9s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="360" cy="166" r="1.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.6s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="719" cy="298" r="2.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.1s" begin="2.9s" repeatCount="indefinite"/></circle>
+<circle cx="206" cy="159" r="1.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.2s" begin="1.0s" repeatCount="indefinite"/></circle>
+<circle cx="829" cy="184" r="3" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.2s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="945" cy="319" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="1.9s" begin="1.3s" repeatCount="indefinite"/></circle>
+<circle cx="556" cy="299" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="2.8s" repeatCount="indefinite"/></circle>
+<text x="48" y="60" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="bold" fill="#eaf6ff">Con qué trabajo</text>
+<text x="952" y="60" text-anchor="end" font-family="'Courier New', monospace" font-size="16" fill="#2ee6b8">// mi stack</text>
+<rect x="48" y="72" width="120" height="5" rx="2.5" fill="url(#tra-acc)"><animate attributeName="width" values="70;150;70" dur="4.5s" repeatCount="indefinite"/></rect>
+<g>
+          <rect x="48" y="92" width="436" height="224" rx="20" fill="#0b1c30" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.8"/>
+          <rect x="78" y="118" width="58" height="58" rx="15" fill="#0a2138" stroke="#38bdf8" stroke-width="2">
+            <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/></rect>
+          <text x="107" y="157" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#38bdf8">Ja</text>
+          <text x="154" y="146" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="bold" fill="#eaf6ff">Java</text>
+          <text x="154" y="172" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#9fb6cc">En progreso · lenguaje principal</text>
+          <text x="84" y="196" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9fb6cc">▸ Programación orientada a objetos</text>
+<text x="84" y="230" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9fb6cc">▸ Ejercicios y proyectos de clase</text>
+          <rect x="84" y="248" width="364" height="10" rx="5" fill="#12283f"/>
+          <rect x="84" y="248" height="10" rx="5" fill="#38bdf8">
+            <animate attributeName="width" values="120;300;210;320;120" dur="6s" repeatCount="indefinite"/></rect>
+          <rect x="84" y="272" width="56" height="40" rx="20" fill="#0a2138" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.6"/><text x="112.0" y="298" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#eaf6ff">POO</text><rect x="154" y="272" width="76" height="40" rx="20" fill="#0a2138" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.6"/><text x="192.0" y="298" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#eaf6ff">Clase</text><rect x="244" y="272" width="116" height="40" rx="20" fill="#0a2138" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.6"/><text x="302.0" y="298" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#eaf6ff">Proyectos</text>
+        </g>
+<g>
+          <rect x="516" y="92" width="436" height="224" rx="20" fill="#0b1c30" stroke="#2ee6b8" stroke-opacity="0.6" stroke-width="1.8"/>
+          <rect x="546" y="118" width="58" height="58" rx="15" fill="#0a2138" stroke="#2ee6b8" stroke-width="2">
+            <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/></rect>
+          <text x="575" y="157" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#2ee6b8">DB</text>
+          <text x="622" y="146" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="bold" fill="#eaf6ff">MySQL</text>
+          <text x="622" y="172" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#9fb6cc">En progreso · datos bien guardados</text>
+          <text x="552" y="196" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9fb6cc">▸ Diseño de bases de datos</text>
+<text x="552" y="230" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9fb6cc">▸ Consultas SQL</text>
+          <rect x="552" y="248" width="364" height="10" rx="5" fill="#12283f"/>
+          <rect x="552" y="248" height="10" rx="5" fill="#2ee6b8">
+            <animate attributeName="width" values="120;300;210;320;120" dur="6s" repeatCount="indefinite"/></rect>
+          <rect x="552" y="272" width="56" height="40" rx="20" fill="#0a2138" stroke="#2ee6b8" stroke-opacity="0.65" stroke-width="1.6"/><text x="580.0" y="298" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#eaf6ff">SQL</text><rect x="622" y="272" width="106" height="40" rx="20" fill="#0a2138" stroke="#2ee6b8" stroke-opacity="0.65" stroke-width="1.6"/><text x="675.0" y="298" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#eaf6ff">Modelado</text><rect x="742" y="272" width="116" height="40" rx="20" fill="#0a2138" stroke="#2ee6b8" stroke-opacity="0.65" stroke-width="1.6"/><text x="800.0" y="298" text-anchor="middle" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#eaf6ff">Consultas</text>
+        </g>
+</g>
+<g clip-path="url(#tra-clip)"><rect x="-320" y="-40" width="190" height="424" fill="#ffffff" opacity="0.05" transform="skewX(-18)">
+      <animateTransform attributeName="transform" type="translate" values="0,0;1500,0;1500,0" keyTimes="0;0.55;1" dur="8s" repeatCount="indefinite" additive="sum"/>
+    </rect></g>
+<rect x="1.5" y="1.5" width="997" height="341" rx="23" fill="none" stroke="#1d4a6b" stroke-width="2"/><rect x="1.5" y="1.5" width="997" height="341" rx="23" fill="none" stroke="url(#acc-line)" stroke-width="2" stroke-dasharray="140 3200" opacity="0.85"><animate attributeName="stroke-dashoffset" values="0;-3340" dur="9s" repeatCount="indefinite"/></rect>
 </svg>

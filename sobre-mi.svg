@@ -1,26 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
-  <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111f"/>
-      <stop offset="1" stop-color="#160b2b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="308" viewBox="0 0 1000 308">
+<defs>
+    <linearGradient id="sob-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b18"/><stop offset="0.55" stop-color="#071426"/><stop offset="1" stop-color="#0a1e33"/>
     </linearGradient>
+    <linearGradient id="sob-acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f7bff"/><stop offset="0.55" stop-color="#38bdf8"/><stop offset="1" stop-color="#2ee6b8"/>
+    </linearGradient>
+    <radialGradient id="sob-glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2f7bff" stop-opacity="0.35"/><stop offset="1" stop-color="#2f7bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sob-glowM" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ee6b8" stop-opacity="0.28"/><stop offset="1" stop-color="#2ee6b8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sob-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#38bdf8" opacity="0.16"/>
+    </pattern>
+    <clipPath id="sob-clip"><rect width="1000" height="308" rx="24"/></clipPath>
   </defs>
-  <rect width="1000" height="280" rx="22" fill="url(#bg2)"/>
-  <rect x="2" y="2" width="996" height="276" rx="20" fill="none" stroke="#ec4899" stroke-opacity="0.5" stroke-width="2"/>
-  <rect width="1000" height="52" rx="22" fill="#0f172a"/>
-  <rect y="30" width="1000" height="22" fill="#0f172a"/>
-  <circle cx="36" cy="26" r="8" fill="#ef4444"/>
-  <circle cx="64" cy="26" r="8" fill="#facc15"/>
-  <circle cx="92" cy="26" r="8" fill="#22c55e"/>
-  <text x="122" y="34" font-family="monospace" font-size="18" fill="#94a3b8">neo@github: ~/sobre-mi</text>
-  <g font-family="monospace" font-size="23">
-    <text x="48" y="104" fill="#22c55e">$</text>
-    <text x="82" y="104" fill="#e2e8f0">whoami</text>
-    <text x="48" y="150" fill="#a5f3fc">💻 Desarrollador en formación</text>
-    <text x="48" y="192" fill="#fbcfe8">📱 Aplicaciones móviles · ⚙️ Sistemas backend</text>
-    <text x="48" y="234" fill="#bbf7d0">🗄️ Gestión de bases de datos</text>
-  </g>
-  <rect x="452" y="214" width="13" height="24" fill="#22c55e">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
+<linearGradient id="acc-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#2ee6b8"/></linearGradient>
+<rect width="1000" height="308" rx="24" fill="url(#sob-bg)"/><rect width="1000" height="308" rx="24" fill="url(#sob-dots)"/>
+<g clip-path="url(#sob-clip)">
+<ellipse cx="120" cy="290" rx="340" ry="170" fill="url(#sob-glowB)"/>
+<ellipse cx="930" cy="30" rx="320" ry="160" fill="url(#sob-glowM)"/>
+<path d="M-20 262 C 180 236, 320 288, 520 256 S 860 222, 1030 270" fill="none" stroke="#2f7bff" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 9" opacity="0.40"><animate attributeName="stroke-dashoffset" values="0;-200" dur="7s" repeatCount="indefinite"/></path>
+<path d="M-20 262 C 180 236, 320 288, 520 256 S 860 222, 1030 270" fill="none" stroke="#2f7bff" stroke-width="1.2" opacity="0.16"/>
+<path d="M-20 278 C 180 257, 320 299, 520 272 S 860 243, 1030 286" fill="none" stroke="#2f7bff" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 9" opacity="0.33"><animate attributeName="stroke-dashoffset" values="0;-200" dur="9s" repeatCount="indefinite"/></path>
+<path d="M-20 278 C 180 257, 320 299, 520 272 S 860 243, 1030 286" fill="none" stroke="#2f7bff" stroke-width="1.2" opacity="0.14"/>
+<path d="M-20 294 C 180 278, 320 310, 520 288 S 860 264, 1030 302" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 9" opacity="0.26"><animate attributeName="stroke-dashoffset" values="0;-200" dur="11s" repeatCount="indefinite"/></path>
+<path d="M-20 294 C 180 278, 320 310, 520 288 S 860 264, 1030 302" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.12"/>
+<path d="M-20 310 C 180 299, 320 321, 520 304 S 860 285, 1030 318" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 9" opacity="0.19"><animate attributeName="stroke-dashoffset" values="0;-200" dur="13s" repeatCount="indefinite"/></path>
+<path d="M-20 310 C 180 299, 320 321, 520 304 S 860 285, 1030 318" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.10"/>
+<circle cx="159" cy="266" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.7s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="123" cy="244" r="2.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="79" cy="74" r="1.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="135" cy="151" r="1.8" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle cx="211" cy="166" r="3" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.9s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="851" cy="74" r="1.4" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.2s" begin="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="119" cy="145" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.0s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="434" cy="54" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="1.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="972" cy="256" r="2.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.5s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="826" cy="273" r="1.8" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.5s" begin="2.9s" repeatCount="indefinite"/></circle>
+<circle cx="617" cy="55" r="2.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="1.9s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle cx="965" cy="104" r="1.4" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.0s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="633" cy="58" r="1.8" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.1s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="276" cy="44" r="1.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.4s" begin="1.7s" repeatCount="indefinite"/></circle>
+<circle cx="347" cy="157" r="1.8" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="429" cy="91" r="2.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.6s" begin="2.3s" repeatCount="indefinite"/></circle>
+<circle cx="98" cy="28" r="3" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.2s" begin="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="99" cy="133" r="2.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.0s" begin="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="924" cy="149" r="2.4" fill="#2ee6b8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" begin="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="744" cy="178" r="1.4" fill="#bfe9ff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.8s" begin="0.9s" repeatCount="indefinite"/></circle>
+<text x="48" y="62" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="bold" fill="#eaf6ff">Sobre mí</text>
+<rect x="48" y="76" width="120" height="5" rx="2.5" fill="url(#sob-acc)"><animate attributeName="width" values="70;150;70" dur="4.5s" repeatCount="indefinite"/></rect>
+<g font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="20" fill="#9fb6cc">
+           <text x="48" y="126">Desarrollador en formación, estudiante del</text>
+           <text x="48" y="156">Grado Superior de DAM en el Colegio Literator.</text>
+           <text x="48" y="196">Me gusta crear aplicaciones útiles, aprender</text>
+           <text x="48" y="226">cómo funcionan por dentro y mejorar un poco</text>
+           <text x="48" y="256">cada día, proyecto a proyecto.</text>
+         </g>
+<g>
+          <rect x="560" y="92" width="392" height="56" rx="16" fill="#0b1c30" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.6"/>
+          <circle cx="596" cy="120" r="17" fill="#0a2138" stroke="#38bdf8" stroke-opacity="0.7"/>
+          <text x="596" y="127" text-anchor="middle" font-size="17">📱</text>
+          <text x="630" y="127" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#eaf6ff">Aplicaciones móviles</text>
+          <circle cx="920" cy="120" r="5" fill="#38bdf8"><animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+        </g>
+<g>
+          <rect x="560" y="160" width="392" height="56" rx="16" fill="#0b1c30" stroke="#2f7bff" stroke-opacity="0.55" stroke-width="1.6"/>
+          <circle cx="596" cy="188" r="17" fill="#0a2138" stroke="#2f7bff" stroke-opacity="0.7"/>
+          <text x="596" y="195" text-anchor="middle" font-size="17">⚙️</text>
+          <text x="630" y="195" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#eaf6ff">Sistemas backend</text>
+          <circle cx="920" cy="188" r="5" fill="#2f7bff"><animate attributeName="opacity" values="1;0.2;1" dur="2.3s" repeatCount="indefinite"/></circle>
+        </g>
+<g>
+          <rect x="560" y="228" width="392" height="56" rx="16" fill="#0b1c30" stroke="#2ee6b8" stroke-opacity="0.55" stroke-width="1.6"/>
+          <circle cx="596" cy="256" r="17" fill="#0a2138" stroke="#2ee6b8" stroke-opacity="0.7"/>
+          <text x="596" y="263" text-anchor="middle" font-size="17">🗄️</text>
+          <text x="630" y="263" font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#eaf6ff">Bases de datos</text>
+          <circle cx="920" cy="256" r="5" fill="#2ee6b8"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+        </g>
+</g>
+<g clip-path="url(#sob-clip)"><rect x="-320" y="-40" width="190" height="388" fill="#ffffff" opacity="0.05" transform="skewX(-18)">
+      <animateTransform attributeName="transform" type="translate" values="0,0;1500,0;1500,0" keyTimes="0;0.55;1" dur="8s" repeatCount="indefinite" additive="sum"/>
+    </rect></g>
+<rect x="1.5" y="1.5" width="997" height="305" rx="23" fill="none" stroke="#1d4a6b" stroke-width="2"/><rect x="1.5" y="1.5" width="997" height="305" rx="23" fill="none" stroke="url(#acc-line)" stroke-width="2" stroke-dasharray="140 3200" opacity="0.85"><animate attributeName="stroke-dashoffset" values="0;-3340" dur="9s" repeatCount="indefinite"/></rect>
 </svg>

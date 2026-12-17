@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="cabecera.svg" alt="Neo Páez Hernández · Future Software Developer · DAM · Colegio Literator · Aranjuez" width="100%" />
+  <img src="cabecera.svg" alt="Neo Páez · @Neo-Paez · Desarrollador en formación · DAM · Colegio Literator · Aranjuez · Java y MySQL" width="100%" />
 </p>
 
 <p align="center">
-  <img src="sobre-mi.svg" alt="Sobre mí: desarrollador en formación especializado en aplicaciones móviles, sistemas backend y gestión de bases de datos" width="100%" />
+  <img src="sobre-mi.svg" alt="Sobre mí: desarrollador en formación, estudiante del Grado Superior de DAM en el Colegio Literator; aplicaciones móviles, sistemas backend y bases de datos" width="100%" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="modo-juego.svg" alt="Modo juego: minijuego en bucle pasándose un nivel, saltando tuberías, recogiendo monedas y llegando a la bandera" width="100%" />
+  <img src="modo-juego.svg" alt="Modo juego: minijuego animado en bucle pasándose un nivel, saltando tuberías, recogiendo monedas y llegando a la bandera" width="100%" />
 </p>
 
 <p align="center">
