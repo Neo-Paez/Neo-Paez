@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#160b2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="280" rx="22" fill="url(#bg2)"/>
+  <rect x="2" y="2" width="996" height="276" rx="20" fill="none" stroke="#ec4899" stroke-opacity="0.5" stroke-width="2"/>
+  <rect width="1000" height="52" rx="22" fill="#0f172a"/>
+  <rect y="30" width="1000" height="22" fill="#0f172a"/>
+  <circle cx="36" cy="26" r="8" fill="#ef4444"/>
+  <circle cx="64" cy="26" r="8" fill="#facc15"/>
+  <circle cx="92" cy="26" r="8" fill="#22c55e"/>
+  <text x="122" y="34" font-family="monospace" font-size="18" fill="#94a3b8">neo@github: ~/sobre-mi</text>
+  <g font-family="monospace" font-size="23">
+    <text x="48" y="104" fill="#22c55e">$</text>
+    <text x="82" y="104" fill="#e2e8f0">whoami</text>
+    <text x="48" y="150" fill="#a5f3fc">💻 Desarrollador en formación</text>
+    <text x="48" y="192" fill="#fbcfe8">📱 Aplicaciones móviles · ⚙️ Sistemas backend</text>
+    <text x="48" y="234" fill="#bbf7d0">🗄️ Gestión de bases de datos</text>
+  </g>
+  <rect x="452" y="214" width="13" height="24" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

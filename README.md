@@ -8,12 +8,9 @@
 
 ### 🚀 Sobre Mí
 
-```text
- ╔═════════════════════════════════════════════════════════════════════════╗
- ║  💻 Desarrollador en formación especializado en aplicaciones móviles,   ║
- ║     sistemas backend y gestión de bases de datos.                       ║
- ╚═════════════════════════════════════════════════════════════════════════╝
-```
+<p align="center">
+  <img src="sobre-mi.svg" alt="Desarrollador en formación especializado en aplicaciones móviles, sistemas backend y gestión de bases de datos" width="100%" />
+</p>
 
 ### 🛠️ Con qué trabajo
 
