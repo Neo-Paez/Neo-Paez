@@ -3,31 +3,19 @@
 </p>
 
 <p align="center">
-  🎓 <b>Estudiante de Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</b>
+  <img src="sobre-mi.svg" alt="Sobre mí: desarrollador en formación especializado en aplicaciones móviles, sistemas backend y gestión de bases de datos" width="100%" />
 </p>
-
-### 🚀 Sobre Mí
 
 <p align="center">
-  <img src="sobre-mi.svg" alt="Desarrollador en formación especializado en aplicaciones móviles, sistemas backend y gestión de bases de datos" width="100%" />
+  <img src="con-que-trabajo.svg" alt="Con qué trabajo: Java (programación orientada a objetos, ejercicios y proyectos de clase) y MySQL (diseño de bases de datos y consultas SQL)" width="100%" />
 </p>
-
-### 🛠️ Con qué trabajo
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="modo-juego.svg" alt="Modo juego: minijuego en bucle pasándose un nivel, saltando tuberías, recogiendo monedas y llegando a la bandera" width="100%" />
 </p>
-
-- **Java**: programación orientada a objetos, ejercicios y proyectos de clase.
-- **MySQL**: diseño de bases de datos y consultas SQL.
-
-### 🎮 Modo juego
 
 <p align="center">
-  <img src="modo-juego.svg" alt="Minijuego en bucle pasándose un nivel" />
+  <a href="mailto:neopaez08@gmail.com">
+    <img src="contacto.svg" alt="Contacto: neopaez08@gmail.com · DAM · Colegio Literator · Aranjuez" width="100%" />
+  </a>
 </p>
-
-### 📫 Contacto
-
-neopaez08@gmail.com
